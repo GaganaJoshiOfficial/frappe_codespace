@@ -1,0 +1,850 @@
+2025-11-01 08:16:42,511 DEBUG cd frappe-bench && python3 -m venv env
+2025-11-01 08:16:46,497 DEBUG cd frappe-bench && /workspace/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-11-01 08:16:48,351 DEBUG cd frappe-bench && /workspace/frappe-bench/env/bin/python -m pip install --quiet wheel
+2025-11-01 08:16:49,696 LOG Getting frappe
+2025-11-01 08:16:49,696 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2025-11-01 08:16:54,160 LOG Installing frappe
+2025-11-01 08:16:54,161 DEBUG cd /workspace/frappe-bench && /workspace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspace/frappe-bench/apps/frappe 
+2025-11-01 08:18:18,330 DEBUG cd /workspace/frappe-bench/apps/frappe && yarn install --check-files
+2025-11-01 08:19:01,860 DEBUG cd frappe-bench && bench build
+2025-11-01 08:19:02,043 INFO /home/frappe/.local/bin/bench build
+2025-11-01 08:19:30,970 LOG setting up backups
+2025-11-01 08:19:31,003 LOG backups were set up
+2025-11-01 08:19:31,003 INFO Bench frappe-bench initialized
+2025-11-01 08:27:21,256 INFO /home/frappe/.local/bin/bench --vesrion
+2025-11-01 08:27:30,675 INFO /home/frappe/.local/bin/bench --version
+2025-11-01 08:27:36,544 INFO /home/frappe/.local/bin/bench start
+2025-11-01 08:27:37,300 INFO /home/frappe/.local/bin/bench schedule
+2025-11-01 08:27:37,328 INFO /home/frappe/.local/bin/bench watch
+2025-11-01 08:27:37,424 INFO /home/frappe/.local/bin/bench worker
+2025-11-01 08:27:37,425 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-01 08:31:41,511 INFO /home/frappe/.local/bin/bench start
+2025-11-01 08:31:42,141 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-01 08:31:42,159 INFO /home/frappe/.local/bin/bench watch
+2025-11-01 08:31:42,215 INFO /home/frappe/.local/bin/bench worker
+2025-11-01 08:31:42,217 INFO /home/frappe/.local/bin/bench schedule
+2025-11-01 09:45:56,467 INFO /home/frappe/.local/bin/bench start
+2025-11-01 09:45:57,438 INFO /home/frappe/.local/bin/bench watch
+2025-11-01 09:45:57,439 INFO /home/frappe/.local/bin/bench worker
+2025-11-01 09:45:57,445 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-01 09:45:57,452 INFO /home/frappe/.local/bin/bench schedule
+2025-11-01 09:58:25,414 INFO /home/frappe/.local/bin/bench --site site1
+2025-11-01 09:58:44,196 INFO /home/frappe/.local/bin/bench --new site site1
+2025-11-01 09:59:27,243 INFO /home/frappe/.local/bin/bench new-site site1.local
+2025-11-01 10:00:05,515 INFO /home/frappe/.local/bin/bench new-site site1.local
+2025-11-01 10:01:12,725 INFO /home/frappe/.local/bin/bench drop-site
+2025-11-01 10:01:21,225 INFO /home/frappe/.local/bin/bench drop-site site1.local
+2025-11-01 10:01:59,223 INFO /home/frappe/.local/bin/bench drop-site site1.local --force
+2025-11-01 10:02:40,446 INFO /home/frappe/.local/bin/bench drop-site site1.local --force
+2025-11-01 10:11:17,812 INFO /home/frappe/.local/bin/bench new-site site2.local --mariadb-root-password 123 --admin-password admin --no-mariadb-socket
+2025-11-01 10:12:01,860 INFO /home/frappe/.local/bin/bench clear-cache
+2025-11-01 10:12:33,373 INFO /home/frappe/.local/bin/bench --site site2.local clear-cache
+2025-11-01 10:21:21,630 INFO /home/frappe/.local/bin/bench clear-cache
+2025-11-01 10:27:21,042 INFO /home/frappe/.local/bin/bench clear-cache
+2025-11-01 10:27:44,048 INFO /home/frappe/.local/bin/bench use site2.local
+2025-11-01 10:28:38,268 INFO /home/frappe/.local/bin/bench start
+2025-11-01 10:28:39,039 INFO /home/frappe/.local/bin/bench schedule
+2025-11-01 10:28:39,149 INFO /home/frappe/.local/bin/bench watch
+2025-11-01 10:28:39,226 INFO /home/frappe/.local/bin/bench worker
+2025-11-01 10:28:39,316 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-01 10:36:28,806 INFO /home/frappe/.local/bin/bench use site2.local
+2025-11-01 10:36:44,064 INFO /home/frappe/.local/bin/bench use site1.local
+2025-11-01 10:42:44,035 INFO /home/frappe/.local/bin/bench new-site site1.local
+2025-11-01 10:43:41,960 INFO /home/frappe/.local/bin/bench use site1.local
+2025-11-01 10:45:51,449 INFO /home/frappe/.local/bin/bench start
+2025-11-01 10:45:51,900 INFO /home/frappe/.local/bin/bench schedule
+2025-11-01 10:45:52,208 INFO /home/frappe/.local/bin/bench worker
+2025-11-01 10:45:52,278 INFO /home/frappe/.local/bin/bench watch
+2025-11-01 10:45:52,288 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-01 10:55:55,635 INFO /home/frappe/.local/bin/bench get-app erpnext
+2025-11-01 10:55:56,185 LOG Getting erpnext
+2025-11-01 10:55:56,185 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git  --depth 1 --origin upstream
+2025-11-01 10:56:00,200 LOG Installing erpnext
+2025-11-01 10:56:00,201 DEBUG cd /workspace/frappe-bench && /workspace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspace/frappe-bench/apps/erpnext 
+2025-11-01 10:56:47,733 DEBUG cd /workspace/frappe-bench/apps/erpnext && yarn install --check-files
+2025-11-01 10:56:48,576 DEBUG bench build --app erpnext
+2025-11-01 10:56:48,809 INFO /home/frappe/.local/bin/bench build --app erpnext
+2025-11-01 10:58:30,162 INFO /home/frappe/.local/bin/bench start
+2025-11-01 10:58:30,776 INFO /home/frappe/.local/bin/bench watch
+2025-11-01 10:58:30,857 INFO /home/frappe/.local/bin/bench worker
+2025-11-01 10:58:31,059 INFO /home/frappe/.local/bin/bench schedule
+2025-11-01 10:58:31,070 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-01 11:01:11,166 INFO /home/frappe/.local/bin/bench --site site1.local install-app erpnext
+2025-11-01 11:05:00,825 INFO /home/frappe/.local/bin/bench update --requirements
+2025-11-01 11:05:03,094 WARNING shallow_clone is set in your bench config.
+However without passing the --reset flag, your repositories will be unshallowed.
+To avoid this, cancel this operation and run `bench update --reset`.
+
+Consider the consequences of `git reset --hard` on your apps before you run that.
+To avoid seeing this warning, set shallow_clone to false in your common_site_config.json
+		
+2025-11-01 11:05:14,545 DEBUG cd /workspace/frappe-bench && /workspace/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-11-01 11:05:15,492 LOG Installing frappe
+2025-11-01 11:05:15,493 DEBUG cd /workspace/frappe-bench && /workspace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspace/frappe-bench/apps/frappe 
+2025-11-01 11:05:17,974 DEBUG cd /workspace/frappe-bench/apps/frappe && yarn install --check-files
+2025-11-01 11:05:20,259 LOG Installing erpnext
+2025-11-01 11:05:20,260 DEBUG cd /workspace/frappe-bench && /workspace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspace/frappe-bench/apps/erpnext 
+2025-11-01 11:05:22,259 DEBUG cd /workspace/frappe-bench/apps/erpnext && yarn install --check-files
+2025-11-01 11:05:22,946 INFO /home/frappe/.local/bin/bench update --patch
+2025-11-01 11:05:23,725 WARNING shallow_clone is set in your bench config.
+However without passing the --reset flag, your repositories will be unshallowed.
+To avoid this, cancel this operation and run `bench update --reset`.
+
+Consider the consequences of `git reset --hard` on your apps before you run that.
+To avoid seeing this warning, set shallow_clone to false in your common_site_config.json
+		
+2025-11-01 11:05:35,649 WARNING /home/frappe/.local/bin/bench update --patch executed with exit code 1
+2025-11-01 11:07:00,878 INFO /home/frappe/.local/bin/bench --site site1.local list-apps
+2025-11-01 11:07:24,319 INFO /home/frappe/.local/bin/bench --site site1.local install-app erpnext
+2025-11-01 11:07:32,690 INFO /home/frappe/.local/bin/bench --site site1.local install-app erpnext
+2025-11-01 11:09:28,619 INFO /home/frappe/.local/bin/bench drop-site site1.local --force
+2025-11-01 11:10:42,500 INFO /home/frappe/.local/bin/bench new-site site1.local
+2025-11-01 11:10:43,563 INFO /home/frappe/.local/bin/bench --site site1.local install-app erpnext
+2025-11-01 11:10:43,977 INFO /home/frappe/.local/bin/bench start
+2025-11-01 11:10:44,629 INFO /home/frappe/.local/bin/bench watch
+2025-11-01 11:10:44,638 INFO /home/frappe/.local/bin/bench worker
+2025-11-01 11:10:44,786 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-01 11:10:44,788 INFO /home/frappe/.local/bin/bench schedule
+2025-11-01 11:11:10,486 INFO /home/frappe/.local/bin/bench --site site1.local list-apps
+2025-11-01 11:11:37,201 INFO /home/frappe/.local/bin/bench --site site1.local list-apps
+2025-11-01 11:12:38,214 INFO /home/frappe/.local/bin/bench drop-site site1.local --force
+2025-11-01 11:12:43,566 INFO /home/frappe/.local/bin/bench new-site site1.local
+2025-11-01 11:13:34,418 INFO /home/frappe/.local/bin/bench --site site1.local install-app erpnext
+2025-11-01 11:13:38,616 INFO /home/frappe/.local/bin/bench start
+2025-11-01 11:13:39,037 INFO /home/frappe/.local/bin/bench schedule
+2025-11-01 11:13:39,384 INFO /home/frappe/.local/bin/bench watch
+2025-11-01 11:13:39,453 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-01 11:13:39,462 INFO /home/frappe/.local/bin/bench worker
+2025-11-01 11:16:04,104 INFO /home/frappe/.local/bin/bench start
+2025-11-01 11:16:04,774 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-01 11:16:04,831 INFO /home/frappe/.local/bin/bench watch
+2025-11-01 11:16:04,914 INFO /home/frappe/.local/bin/bench schedule
+2025-11-01 11:16:04,922 INFO /home/frappe/.local/bin/bench worker
+2025-11-01 11:17:10,311 INFO /home/frappe/.local/bin/bench --site site1.local maintaincemode-off
+2025-11-01 11:17:45,958 INFO /home/frappe/.local/bin/bench --site site1.local set-maintenance-mode off
+2025-11-01 11:17:56,807 INFO /home/frappe/.local/bin/bench start
+2025-11-01 11:17:57,408 INFO /home/frappe/.local/bin/bench worker
+2025-11-01 11:17:57,449 INFO /home/frappe/.local/bin/bench watch
+2025-11-01 11:17:57,530 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-01 11:17:57,586 INFO /home/frappe/.local/bin/bench schedule
+2025-11-01 11:19:35,642 INFO /home/frappe/.local/bin/bench --site site1.local list-apps
+2025-11-01 11:20:11,914 INFO /home/frappe/.local/bin/bench --site site1.local install-app erpnext
+2025-11-01 11:27:35,958 INFO /home/frappe/.local/bin/bench --site site1.local clear-cache
+2025-11-01 11:27:43,771 INFO /home/frappe/.local/bin/bench --site site1.local install-app erpnext
+2025-11-01 11:27:59,192 INFO /home/frappe/.local/bin/bench drop-site site1.local --force
+2025-11-03 05:11:25,881 INFO /home/frappe/.local/bin/bench start
+2025-11-03 05:11:26,874 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-03 05:11:26,957 INFO /home/frappe/.local/bin/bench schedule
+2025-11-03 05:11:27,018 INFO /home/frappe/.local/bin/bench worker
+2025-11-03 05:11:27,037 INFO /home/frappe/.local/bin/bench watch
+2025-11-03 05:15:10,379 INFO /home/frappe/.local/bin/bench start
+2025-11-03 05:15:10,902 INFO /home/frappe/.local/bin/bench watch
+2025-11-03 05:15:11,110 INFO /home/frappe/.local/bin/bench schedule
+2025-11-03 05:15:11,259 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-03 05:15:11,271 INFO /home/frappe/.local/bin/bench worker
+2025-11-03 05:16:36,189 INFO /home/frappe/.local/bin/bench start
+2025-11-03 05:16:36,903 INFO /home/frappe/.local/bin/bench watch
+2025-11-03 05:16:37,036 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-03 05:16:37,114 INFO /home/frappe/.local/bin/bench schedule
+2025-11-03 05:16:37,146 INFO /home/frappe/.local/bin/bench worker
+2025-11-03 05:22:36,582 INFO /home/frappe/.local/bin/bench start
+2025-11-03 05:22:37,124 INFO /home/frappe/.local/bin/bench worker
+2025-11-03 05:22:37,379 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-03 05:22:37,476 INFO /home/frappe/.local/bin/bench schedule
+2025-11-03 05:22:37,556 INFO /home/frappe/.local/bin/bench watch
+2025-11-03 05:27:55,938 INFO /home/frappe/.local/bin/bench --site site1.local reinstall
+2025-11-03 05:29:51,987 INFO /home/frappe/.local/bin/bench start
+2025-11-03 05:29:52,521 INFO /home/frappe/.local/bin/bench schedule
+2025-11-03 05:29:52,767 INFO /home/frappe/.local/bin/bench watch
+2025-11-03 05:29:52,772 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-03 05:29:52,767 INFO /home/frappe/.local/bin/bench worker
+2025-11-03 05:35:54,778 INFO /home/frappe/.local/bin/bench --site site1.local list-apps
+2025-11-03 05:37:01,759 INFO /home/frappe/.local/bin/bench --site site1.local install-app erpnext
+2025-11-03 05:38:46,748 INFO /home/frappe/.local/bin/bench --site site1.local remove-from-installed-apps erpnext
+2025-11-03 05:40:59,189 INFO /home/frappe/.local/bin/bench get-app erpnext --branch version-15
+2025-11-03 05:40:59,834 LOG Getting erpnext
+2025-11-03 05:40:59,834 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2025-11-03 05:41:06,119 LOG Installing erpnext
+2025-11-03 05:41:06,120 DEBUG cd /workspace/frappe-bench && /workspace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspace/frappe-bench/apps/erpnext 
+2025-11-03 05:41:18,987 DEBUG cd /workspace/frappe-bench/apps/erpnext && yarn install --check-files
+2025-11-03 05:41:19,675 DEBUG bench build --app erpnext
+2025-11-03 05:41:19,888 INFO /home/frappe/.local/bin/bench build --app erpnext
+2025-11-03 05:41:46,782 INFO /home/frappe/.local/bin/bench --site site1.local install-app erpnext
+2025-11-03 05:44:12,830 INFO /home/frappe/.local/bin/bench drop-site site1.local --force
+2025-11-03 05:45:20,126 INFO /home/frappe/.local/bin/bench drop-site site1.local --force
+2025-11-03 05:45:36,750 INFO /home/frappe/.local/bin/bench new-site site1.local
+2025-11-03 05:46:38,157 INFO /home/frappe/.local/bin/bench --site site1.local install-app erpnext
+2025-11-03 05:48:05,277 INFO /home/frappe/.local/bin/bench --site site1.local list-apps
+2025-11-03 05:48:13,478 INFO /home/frappe/.local/bin/bench start
+2025-11-03 05:48:14,331 INFO /home/frappe/.local/bin/bench schedule
+2025-11-03 05:48:14,347 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-03 05:48:14,359 INFO /home/frappe/.local/bin/bench watch
+2025-11-03 05:48:14,386 INFO /home/frappe/.local/bin/bench worker
+2025-11-03 05:50:33,342 INFO /home/frappe/.local/bin/bench --site site1.local list-apps
+2025-11-03 05:51:25,450 INFO /home/frappe/.local/bin/bench restart
+2025-11-03 05:51:36,565 INFO /home/frappe/.local/bin/bench restart
+2025-11-03 05:51:36,996 INFO /home/frappe/.local/bin/bench --site site1.local migrate
+2025-11-03 05:51:44,971 INFO /home/frappe/.local/bin/bench --site site1.local clear-cache
+2025-11-03 05:51:56,586 INFO /home/frappe/.local/bin/bench start
+2025-11-03 05:51:57,323 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-03 05:51:57,354 INFO /home/frappe/.local/bin/bench worker
+2025-11-03 05:51:57,432 INFO /home/frappe/.local/bin/bench schedule
+2025-11-03 05:51:57,432 INFO /home/frappe/.local/bin/bench watch
+2025-11-03 05:54:21,069 INFO /home/frappe/.local/bin/bench --site site1.local list-apps
+2025-11-03 05:55:44,476 INFO /home/frappe/.local/bin/bench start
+2025-11-03 05:55:45,017 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-03 05:55:45,369 INFO /home/frappe/.local/bin/bench watch
+2025-11-03 05:55:45,425 INFO /home/frappe/.local/bin/bench worker
+2025-11-03 05:55:45,428 INFO /home/frappe/.local/bin/bench schedule
+2025-11-03 05:56:55,129 INFO /home/frappe/.local/bin/bench start
+2025-11-03 05:56:55,792 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-03 05:56:55,804 INFO /home/frappe/.local/bin/bench watch
+2025-11-03 05:56:55,814 INFO /home/frappe/.local/bin/bench worker
+2025-11-03 05:56:55,886 INFO /home/frappe/.local/bin/bench schedule
+2025-11-03 05:57:52,895 INFO /home/frappe/.local/bin/bench start
+2025-11-03 05:57:53,572 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-03 05:57:53,729 INFO /home/frappe/.local/bin/bench watch
+2025-11-03 05:57:53,778 INFO /home/frappe/.local/bin/bench schedule
+2025-11-03 05:57:53,792 INFO /home/frappe/.local/bin/bench worker
+2025-11-05 07:33:32,664 INFO /home/frappe/.local/bin/bench start
+2025-11-05 07:33:33,332 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-05 07:33:33,880 INFO /home/frappe/.local/bin/bench watch
+2025-11-05 07:33:33,906 INFO /home/frappe/.local/bin/bench schedule
+2025-11-05 07:33:33,906 INFO /home/frappe/.local/bin/bench worker
+2025-11-05 07:52:50,552 INFO /home/frappe/.local/bin/bench start
+2025-11-05 07:52:51,180 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-05 07:52:51,455 INFO /home/frappe/.local/bin/bench schedule
+2025-11-05 07:52:51,462 INFO /home/frappe/.local/bin/bench worker
+2025-11-05 07:52:51,464 INFO /home/frappe/.local/bin/bench watch
+2025-11-05 07:55:07,793 INFO /home/frappe/.local/bin/bench mariadb
+2025-11-05 08:16:45,728 INFO /home/frappe/.local/bin/bench mariadb
+2025-11-05 09:45:22,614 INFO /home/frappe/.local/bin/bench start
+2025-11-05 09:45:23,850 INFO /home/frappe/.local/bin/bench schedule
+2025-11-05 09:45:23,861 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-05 09:45:23,899 INFO /home/frappe/.local/bin/bench worker
+2025-11-05 09:45:23,909 INFO /home/frappe/.local/bin/bench watch
+2025-11-05 10:00:26,142 INFO /home/frappe/.local/bin/bench start
+2025-11-05 10:00:26,966 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-05 10:00:26,975 INFO /home/frappe/.local/bin/bench watch
+2025-11-05 10:00:27,096 INFO /home/frappe/.local/bin/bench worker
+2025-11-05 10:00:27,102 INFO /home/frappe/.local/bin/bench schedule
+2025-11-05 10:01:46,948 INFO /home/frappe/.local/bin/bench --site site1.local set-maintenance-mode off
+2025-11-05 10:01:57,612 INFO /home/frappe/.local/bin/bench --site site1.local migrate
+2025-11-05 10:02:06,961 INFO /home/frappe/.local/bin/bench start
+2025-11-05 10:02:07,445 INFO /home/frappe/.local/bin/bench schedule
+2025-11-05 10:02:07,751 INFO /home/frappe/.local/bin/bench worker
+2025-11-05 10:02:07,762 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-05 10:02:07,764 INFO /home/frappe/.local/bin/bench watch
+2025-11-05 12:48:03,707 INFO /home/frappe/.local/bin/bench start
+2025-11-05 12:48:04,512 INFO /home/frappe/.local/bin/bench schedule
+2025-11-05 12:48:04,683 INFO /home/frappe/.local/bin/bench worker
+2025-11-05 12:48:04,987 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-05 12:48:04,990 INFO /home/frappe/.local/bin/bench watch
+2025-11-05 12:49:37,691 INFO /home/frappe/.local/bin/bench start
+2025-11-05 12:49:38,394 INFO /home/frappe/.local/bin/bench schedule
+2025-11-05 12:49:38,543 INFO /home/frappe/.local/bin/bench watch
+2025-11-05 12:49:38,643 INFO /home/frappe/.local/bin/bench worker
+2025-11-05 12:49:38,669 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-06 05:21:58,790 INFO /home/frappe/.local/bin/bench start
+2025-11-06 05:22:00,170 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-06 05:22:00,177 INFO /home/frappe/.local/bin/bench schedule
+2025-11-06 05:22:00,251 INFO /home/frappe/.local/bin/bench worker
+2025-11-06 05:22:00,273 INFO /home/frappe/.local/bin/bench watch
+2025-11-06 05:23:30,242 INFO /home/frappe/.local/bin/bench start
+2025-11-06 05:23:30,919 INFO /home/frappe/.local/bin/bench watch
+2025-11-06 05:23:30,977 INFO /home/frappe/.local/bin/bench worker
+2025-11-06 05:23:31,035 INFO /home/frappe/.local/bin/bench schedule
+2025-11-06 05:23:31,128 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-06 05:38:07,883 INFO /home/frappe/.local/bin/bench start
+2025-11-06 05:38:08,587 INFO /home/frappe/.local/bin/bench watch
+2025-11-06 05:38:08,597 INFO /home/frappe/.local/bin/bench worker
+2025-11-06 05:38:08,616 INFO /home/frappe/.local/bin/bench schedule
+2025-11-06 05:38:08,704 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-06 05:41:05,523 INFO /home/frappe/.local/bin/bench start
+2025-11-06 05:41:06,326 INFO /home/frappe/.local/bin/bench watch
+2025-11-06 05:41:06,344 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-06 05:41:06,350 INFO /home/frappe/.local/bin/bench worker
+2025-11-06 05:41:06,392 INFO /home/frappe/.local/bin/bench schedule
+2025-11-06 05:43:18,592 INFO /home/frappe/.local/bin/bench start
+2025-11-06 05:43:19,236 INFO /home/frappe/.local/bin/bench schedule
+2025-11-06 05:43:19,333 INFO /home/frappe/.local/bin/bench watch
+2025-11-06 05:43:19,336 INFO /home/frappe/.local/bin/bench worker
+2025-11-06 05:43:19,365 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-06 06:15:15,644 INFO /home/frappe/.local/bin/bench start
+2025-11-06 06:15:16,231 INFO /home/frappe/.local/bin/bench schedule
+2025-11-06 06:15:16,330 INFO /home/frappe/.local/bin/bench watch
+2025-11-06 06:15:16,412 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-06 06:15:16,465 INFO /home/frappe/.local/bin/bench worker
+2025-11-06 06:16:50,757 INFO /home/frappe/.local/bin/bench start
+2025-11-06 06:17:12,343 INFO /home/frappe/.local/bin/bench stop
+2025-11-06 06:17:17,970 INFO /home/frappe/.local/bin/bench start
+2025-11-06 06:18:35,801 INFO /home/frappe/.local/bin/bench start
+2025-11-06 06:18:36,388 INFO /home/frappe/.local/bin/bench schedule
+2025-11-06 06:18:36,467 INFO /home/frappe/.local/bin/bench worker
+2025-11-06 06:18:36,518 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-06 06:18:36,615 INFO /home/frappe/.local/bin/bench watch
+2025-11-06 06:19:08,159 INFO /home/frappe/.local/bin/bench start
+2025-11-06 06:19:08,797 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-06 06:19:09,090 INFO /home/frappe/.local/bin/bench schedule
+2025-11-06 06:19:09,097 INFO /home/frappe/.local/bin/bench watch
+2025-11-06 06:19:09,097 INFO /home/frappe/.local/bin/bench worker
+2025-11-06 06:20:18,768 INFO /home/frappe/.local/bin/bench start
+2025-11-06 06:20:19,435 INFO /home/frappe/.local/bin/bench watch
+2025-11-06 06:20:19,436 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-06 06:20:19,606 INFO /home/frappe/.local/bin/bench schedule
+2025-11-06 06:20:19,617 INFO /home/frappe/.local/bin/bench worker
+2025-11-06 06:22:35,914 INFO /home/frappe/.local/bin/bench start
+2025-11-06 06:22:36,642 INFO /home/frappe/.local/bin/bench worker
+2025-11-06 06:22:36,676 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-06 06:22:36,676 INFO /home/frappe/.local/bin/bench schedule
+2025-11-06 06:22:36,749 INFO /home/frappe/.local/bin/bench watch
+2025-11-06 06:23:23,716 INFO /home/frappe/.local/bin/bench start --port 8080
+2025-11-06 06:23:23,723 WARNING /home/frappe/.local/bin/bench start --port 8080 executed with exit code 2
+2025-11-06 06:23:24,309 INFO A newer version of bench is available: 5.26.0 → 5.27.0
+2025-11-06 06:23:43,936 INFO /home/frappe/.local/bin/bench start
+2025-11-06 06:23:44,586 INFO /home/frappe/.local/bin/bench schedule
+2025-11-06 06:23:44,711 INFO /home/frappe/.local/bin/bench watch
+2025-11-06 06:23:44,792 INFO /home/frappe/.local/bin/bench worker
+2025-11-06 06:23:44,845 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-06 06:25:32,465 INFO /home/frappe/.local/bin/bench start
+2025-11-06 06:25:33,292 INFO /home/frappe/.local/bin/bench worker
+2025-11-06 06:25:33,293 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-06 06:25:33,338 INFO /home/frappe/.local/bin/bench schedule
+2025-11-06 06:25:33,335 INFO /home/frappe/.local/bin/bench watch
+2025-11-06 06:54:31,880 INFO /home/frappe/.local/bin/bench start
+2025-11-06 06:54:32,518 INFO /home/frappe/.local/bin/bench watch
+2025-11-06 06:54:32,668 INFO /home/frappe/.local/bin/bench schedule
+2025-11-06 06:54:32,671 INFO /home/frappe/.local/bin/bench worker
+2025-11-06 06:54:32,676 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-10 13:46:03,407 INFO /home/frappe/.local/bin/bench start
+2025-11-10 13:46:04,694 INFO /home/frappe/.local/bin/bench schedule
+2025-11-10 13:46:04,938 INFO /home/frappe/.local/bin/bench worker
+2025-11-10 13:46:05,009 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-10 13:46:05,036 INFO /home/frappe/.local/bin/bench watch
+2025-11-10 13:47:22,763 INFO /home/frappe/.local/bin/bench start
+2025-11-10 13:47:23,427 INFO /home/frappe/.local/bin/bench worker
+2025-11-10 13:47:23,504 INFO /home/frappe/.local/bin/bench watch
+2025-11-10 13:47:23,543 INFO /home/frappe/.local/bin/bench schedule
+2025-11-10 13:47:23,564 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-10 13:48:20,415 INFO /home/frappe/.local/bin/bench start
+2025-11-10 13:48:21,130 INFO /home/frappe/.local/bin/bench worker
+2025-11-10 13:48:21,175 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-10 13:48:21,179 INFO /home/frappe/.local/bin/bench schedule
+2025-11-10 13:48:21,182 INFO /home/frappe/.local/bin/bench watch
+2025-11-10 13:49:53,373 INFO /home/frappe/.local/bin/bench start
+2025-11-10 13:49:53,896 INFO /home/frappe/.local/bin/bench schedule
+2025-11-10 13:49:54,076 INFO /home/frappe/.local/bin/bench watch
+2025-11-10 13:49:54,199 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-10 13:49:54,233 INFO /home/frappe/.local/bin/bench worker
+2025-11-15 05:27:20,075 INFO /home/frappe/.local/bin/bench start
+2025-11-15 05:27:21,543 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-15 05:27:21,677 INFO /home/frappe/.local/bin/bench watch
+2025-11-15 05:27:21,746 INFO /home/frappe/.local/bin/bench schedule
+2025-11-15 05:27:21,788 INFO /home/frappe/.local/bin/bench worker
+2025-11-15 05:28:08,551 INFO /home/frappe/.local/bin/bench start
+2025-11-15 05:28:09,245 INFO /home/frappe/.local/bin/bench watch
+2025-11-15 05:28:09,374 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-15 05:28:09,546 INFO /home/frappe/.local/bin/bench schedule
+2025-11-15 05:28:09,588 INFO /home/frappe/.local/bin/bench worker
+2025-11-15 09:23:22,032 INFO /home/frappe/.local/bin/bench start
+2025-11-15 09:23:23,747 INFO /home/frappe/.local/bin/bench worker
+2025-11-15 09:23:23,810 INFO /home/frappe/.local/bin/bench watch
+2025-11-15 09:23:23,814 INFO /home/frappe/.local/bin/bench schedule
+2025-11-15 09:23:24,054 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-15 09:24:19,018 INFO /home/frappe/.local/bin/bench start
+2025-11-15 09:24:19,661 INFO /home/frappe/.local/bin/bench schedule
+2025-11-15 09:24:19,961 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-15 09:24:19,964 INFO /home/frappe/.local/bin/bench worker
+2025-11-15 09:24:20,021 INFO /home/frappe/.local/bin/bench watch
+2025-11-17 09:27:54,240 INFO /home/frappe/.local/bin/bench start
+2025-11-17 09:27:55,023 INFO /home/frappe/.local/bin/bench schedule
+2025-11-17 09:27:55,257 INFO /home/frappe/.local/bin/bench watch
+2025-11-17 09:27:55,323 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-17 09:27:55,372 INFO /home/frappe/.local/bin/bench worker
+2025-11-17 09:28:52,964 INFO /home/frappe/.local/bin/bench start
+2025-11-17 09:28:53,614 INFO /home/frappe/.local/bin/bench worker
+2025-11-17 09:28:53,730 INFO /home/frappe/.local/bin/bench watch
+2025-11-17 09:28:53,741 INFO /home/frappe/.local/bin/bench schedule
+2025-11-17 09:28:53,837 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 05:08:20,370 INFO /home/frappe/.local/bin/bench start
+2025-11-18 05:08:20,983 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 05:08:21,238 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 05:08:21,523 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 05:08:21,529 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 06:03:55,328 INFO /home/frappe/.local/bin/bench start
+2025-11-18 06:03:55,969 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 06:03:56,065 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 06:03:56,083 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 06:03:56,148 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 06:07:02,740 INFO /home/frappe/.local/bin/bench start
+2025-11-18 06:07:03,382 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 06:07:03,496 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 06:07:03,603 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 06:07:03,606 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 06:13:50,497 INFO /home/frappe/.local/bin/bench start
+2025-11-18 06:13:51,152 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 06:13:51,161 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 06:13:51,265 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 06:13:51,336 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 06:17:13,145 INFO /home/frappe/.local/bin/bench start
+2025-11-18 06:17:13,740 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 06:17:13,956 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 06:17:14,007 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 06:17:14,028 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 06:19:05,682 INFO /home/frappe/.local/bin/bench start
+2025-11-18 06:19:06,417 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 06:19:06,420 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 06:19:06,537 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 06:19:06,570 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 09:02:24,801 INFO /home/frappe/.local/bin/bench start
+2025-11-18 09:02:25,879 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 09:02:26,024 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 09:02:26,045 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 09:02:26,086 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 09:03:50,686 INFO /home/frappe/.local/bin/bench start
+2025-11-18 09:03:51,453 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 09:03:51,492 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 09:03:51,540 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 09:03:51,558 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 09:52:34,478 INFO /home/frappe/.local/bin/bench start
+2025-11-18 09:52:35,203 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 09:52:35,273 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 09:52:35,351 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 09:52:35,433 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 11:31:11,097 INFO /home/frappe/.local/bin/bench start
+2025-11-18 11:31:12,559 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 11:31:12,626 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 11:31:12,662 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 11:31:12,704 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 11:31:51,548 INFO /home/frappe/.local/bin/bench start
+2025-11-18 11:31:52,135 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 11:31:52,253 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 11:31:52,270 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 11:31:52,378 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 14:08:08,230 INFO /home/frappe/.local/bin/bench start
+2025-11-18 14:08:08,906 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 14:08:09,021 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 14:08:09,087 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 14:08:09,091 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 14:08:41,760 INFO /home/frappe/.local/bin/bench start
+2025-11-18 14:08:42,526 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 14:08:42,680 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 14:08:42,696 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 14:08:42,781 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 14:09:30,636 INFO /home/frappe/.local/bin/bench start
+2025-11-18 14:09:31,395 INFO /home/frappe/.local/bin/bench watch
+2025-11-18 14:09:31,407 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-18 14:09:31,442 INFO /home/frappe/.local/bin/bench worker
+2025-11-18 14:09:31,502 INFO /home/frappe/.local/bin/bench schedule
+2025-11-18 14:10:27,286 INFO /home/frappe/.local/bin/bench start
+2025-11-18 14:11:12,831 INFO /home/frappe/.local/bin/bench start
+2025-11-18 14:11:32,437 INFO /home/frappe/.local/bin/bench start
+2025-11-18 14:12:34,304 INFO /home/frappe/.local/bin/bench start
+2025-11-18 14:13:38,613 INFO /home/frappe/.local/bin/bench start
+2025-11-18 14:15:03,009 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:02:23,793 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:02:25,146 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:02:25,181 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:02:25,282 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:02:25,377 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:03:04,783 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:03:05,243 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:03:05,539 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:03:05,594 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:03:05,601 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:04:12,833 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:04:13,564 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:04:13,746 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:04:13,810 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:04:13,823 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:05:11,285 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:05:11,808 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:05:12,170 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:05:12,204 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:05:12,262 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:08:46,322 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:10:11,460 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:10:12,145 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:10:12,669 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:10:12,744 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:10:12,876 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:12:25,136 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:12:25,758 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:12:25,888 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:12:25,937 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:12:25,947 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:13:34,817 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:13:35,644 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:13:35,646 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:13:35,658 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:13:35,686 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:13:53,511 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:13:54,198 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:13:54,391 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:13:54,518 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:13:54,521 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:15:04,468 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:15:05,230 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:15:05,390 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:15:05,414 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:15:05,419 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:16:41,717 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:16:42,386 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:16:42,488 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:16:42,542 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:16:42,579 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:17:38,473 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:17:39,148 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:17:39,154 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:17:39,163 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:17:39,218 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:18:00,163 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:18:00,929 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:18:01,095 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:18:01,104 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:18:01,113 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:18:34,364 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:18:35,107 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:18:35,122 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:18:35,127 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:18:35,172 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:18:57,797 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:18:58,521 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:18:58,602 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:18:58,751 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:18:58,782 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:19:35,818 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:19:36,416 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:19:36,505 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:19:36,699 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:19:36,701 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:19:47,406 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:19:48,155 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:19:48,228 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:19:48,295 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:19:48,297 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:20:30,766 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:20:31,170 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:20:31,527 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:20:31,704 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:20:31,766 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:21:20,689 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:21:21,355 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:21:21,606 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:21:21,678 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:21:21,712 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:22:20,007 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:22:20,925 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:22:21,187 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:22:21,217 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:22:21,308 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:22:52,788 INFO /home/frappe/.local/bin/bench stop
+2025-11-19 05:24:47,796 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:24:48,281 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:24:48,637 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:24:48,639 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:24:48,693 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:25:11,495 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:25:12,163 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:25:12,189 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:25:12,335 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:25:12,342 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:25:33,312 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:25:34,103 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:25:34,391 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:25:34,541 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:25:34,549 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:25:42,448 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:25:43,060 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:25:43,496 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:25:43,563 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:25:43,645 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:26:24,491 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:26:25,225 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:26:25,273 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:26:25,393 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:26:25,460 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:28:02,518 INFO /home/frappe/.local/bin/bench list-sites
+2025-11-19 05:29:02,701 INFO /home/frappe/.local/bin/bench --site site1.local clear-cache
+2025-11-19 05:29:03,818 INFO /home/frappe/.local/bin/bench --site site1.local clear-redis
+2025-11-19 05:30:40,230 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:30:40,818 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:30:41,060 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:30:41,117 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:30:41,123 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:30:54,832 INFO /home/frappe/.local/bin/bench --site site1.local doctor
+2025-11-19 05:32:21,966 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:32:22,691 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:32:22,823 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:32:22,825 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:32:22,881 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:33:54,554 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:33:55,291 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:33:55,357 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:33:55,387 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:33:55,421 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:34:28,096 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:34:28,633 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:34:28,807 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:34:28,852 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:34:28,910 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:34:55,009 INFO /home/frappe/.local/bin/bench --site site1.local clear-cache
+2025-11-19 05:35:01,282 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:35:01,762 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:35:02,099 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:35:02,173 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:35:02,174 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:35:29,688 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:35:30,391 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:35:30,392 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:35:30,405 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:35:30,461 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:36:04,436 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:36:04,904 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:36:05,204 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:36:05,297 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:36:05,310 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:37:27,660 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:37:28,335 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:37:28,487 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:37:28,497 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:37:28,526 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:38:20,667 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:38:21,407 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:38:21,579 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:38:21,646 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:38:21,725 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:40:37,260 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:40:38,108 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:40:38,288 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:40:38,308 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:40:38,398 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:44:39,630 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:44:40,395 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:44:40,397 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:44:40,496 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:44:40,506 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:47:27,761 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:47:28,408 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 05:47:28,449 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 05:47:28,534 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 05:47:28,667 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 05:48:03,346 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:49:03,597 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:49:33,797 INFO /home/frappe/.local/bin/bench start
+2025-11-19 05:53:41,614 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:22:54,680 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:25:46,993 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:25:47,681 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:25:48,000 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:25:48,015 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:25:48,028 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:28:44,699 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:28:45,401 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:28:45,406 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:28:45,527 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:28:45,550 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:29:29,952 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:29:30,572 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:29:30,626 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:29:30,675 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:29:30,784 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:29:56,224 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:29:56,905 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:29:56,988 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:29:57,141 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:29:57,170 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:31:18,737 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:31:19,429 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:31:19,607 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:31:19,721 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:31:19,726 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:32:04,614 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:32:05,514 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:32:05,637 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:32:05,641 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:32:05,746 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:33:54,510 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:33:55,149 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:33:55,280 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:33:55,309 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:33:55,406 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:34:49,281 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:34:50,064 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:34:50,081 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:34:50,255 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:34:50,344 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:37:10,677 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:37:11,361 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:37:11,392 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:37:11,412 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:37:11,451 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:38:13,049 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:38:14,036 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:38:14,097 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:38:14,367 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:38:14,436 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:38:55,949 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:38:56,635 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:38:56,789 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:38:56,980 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:38:57,071 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:42:59,768 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:43:00,458 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:43:00,459 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:43:00,475 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:43:00,541 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:49:12,770 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:49:13,579 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:49:13,627 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:49:13,674 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:49:13,675 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-19 06:50:25,694 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:50:26,175 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:50:26,512 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-19 06:50:26,663 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:50:26,680 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:53:22,046 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:53:50,611 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:54:47,924 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:55:33,850 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:55:34,544 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:55:34,549 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-19 06:55:34,821 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:55:34,847 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:56:13,465 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-11-19 06:56:34,760 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:56:35,434 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-19 06:56:35,448 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:56:35,515 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:56:35,649 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:58:33,930 INFO /home/frappe/.local/bin/bench start
+2025-11-19 06:58:35,035 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 06:58:35,121 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 06:58:35,206 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 06:58:35,293 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-19 07:19:31,725 INFO /home/frappe/.local/bin/bench start
+2025-11-19 07:19:32,318 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-19 07:19:32,347 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 07:19:32,469 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 07:19:32,472 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 09:59:09,822 INFO /home/frappe/.local/bin/bench start
+2025-11-19 09:59:10,538 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-19 09:59:10,618 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 09:59:10,717 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 09:59:10,853 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 10:00:05,604 INFO /home/frappe/.local/bin/bench start
+2025-11-19 10:00:06,256 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 10:00:06,472 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 10:00:06,574 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-19 10:00:06,598 INFO /home/frappe/.local/bin/bench watch
+2025-11-19 10:34:00,752 INFO /home/frappe/.local/bin/bench start
+2025-11-19 10:34:01,337 INFO /home/frappe/.local/bin/bench schedule
+2025-11-19 10:34:01,523 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-19 10:34:01,560 INFO /home/frappe/.local/bin/bench worker
+2025-11-19 10:34:01,562 INFO /home/frappe/.local/bin/bench watch
+2025-11-20 10:07:31,275 INFO /home/frappe/.local/bin/bench start
+2025-11-20 10:07:32,160 INFO /home/frappe/.local/bin/bench watch
+2025-11-20 10:07:32,301 INFO /home/frappe/.local/bin/bench worker
+2025-11-20 10:07:32,354 INFO /home/frappe/.local/bin/bench schedule
+2025-11-20 10:07:32,362 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-20 10:08:55,055 INFO /home/frappe/.local/bin/bench start
+2025-11-20 10:08:55,714 INFO /home/frappe/.local/bin/bench worker
+2025-11-20 10:08:56,247 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-20 10:08:56,277 INFO /home/frappe/.local/bin/bench schedule
+2025-11-20 10:08:56,393 INFO /home/frappe/.local/bin/bench watch
+2025-11-21 09:31:07,978 INFO /home/frappe/.local/bin/bench start
+2025-11-21 09:31:08,966 INFO /home/frappe/.local/bin/bench watch
+2025-11-21 09:31:09,025 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-21 09:31:09,042 INFO /home/frappe/.local/bin/bench schedule
+2025-11-21 09:31:09,052 INFO /home/frappe/.local/bin/bench worker
+2025-11-21 09:32:03,958 INFO /home/frappe/.local/bin/bench start
+2025-11-21 09:32:04,322 INFO /home/frappe/.local/bin/bench schedule
+2025-11-21 09:32:04,742 INFO /home/frappe/.local/bin/bench watch
+2025-11-21 09:32:04,816 INFO /home/frappe/.local/bin/bench worker
+2025-11-21 09:32:04,848 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-22 06:40:27,525 INFO /home/frappe/.local/bin/bench start
+2025-11-22 06:40:28,359 INFO /home/frappe/.local/bin/bench worker
+2025-11-22 06:40:28,476 INFO /home/frappe/.local/bin/bench schedule
+2025-11-22 06:40:28,479 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-22 06:40:28,527 INFO /home/frappe/.local/bin/bench watch
+2025-11-22 06:41:37,642 INFO /home/frappe/.local/bin/bench start
+2025-11-22 06:41:38,436 INFO /home/frappe/.local/bin/bench worker
+2025-11-22 06:41:38,462 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-22 06:41:38,465 INFO /home/frappe/.local/bin/bench schedule
+2025-11-22 06:41:38,496 INFO /home/frappe/.local/bin/bench watch
+2025-11-22 10:00:14,751 INFO /home/frappe/.local/bin/bench start
+2025-11-22 10:00:16,069 INFO /home/frappe/.local/bin/bench schedule
+2025-11-22 10:00:16,171 INFO /home/frappe/.local/bin/bench watch
+2025-11-22 10:00:16,239 INFO /home/frappe/.local/bin/bench worker
+2025-11-22 10:00:16,282 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-22 10:01:10,278 INFO /home/frappe/.local/bin/bench start
+2025-11-22 10:01:10,915 INFO /home/frappe/.local/bin/bench schedule
+2025-11-22 10:01:11,036 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-22 10:01:11,041 INFO /home/frappe/.local/bin/bench watch
+2025-11-22 10:01:11,117 INFO /home/frappe/.local/bin/bench worker
+2025-11-24 05:48:00,903 INFO /home/frappe/.local/bin/bench start
+2025-11-24 05:48:01,721 INFO /home/frappe/.local/bin/bench watch
+2025-11-24 05:48:01,790 INFO /home/frappe/.local/bin/bench worker
+2025-11-24 05:48:01,791 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-24 05:48:01,800 INFO /home/frappe/.local/bin/bench schedule
+2025-11-24 05:48:42,235 INFO /home/frappe/.local/bin/bench start
+2025-11-24 05:48:42,832 INFO /home/frappe/.local/bin/bench worker
+2025-11-24 05:48:42,988 INFO /home/frappe/.local/bin/bench watch
+2025-11-24 05:48:43,101 INFO /home/frappe/.local/bin/bench schedule
+2025-11-24 05:48:43,143 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-24 06:50:10,524 INFO /home/frappe/.local/bin/bench start
+2025-11-24 06:50:11,310 INFO /home/frappe/.local/bin/bench watch
+2025-11-24 06:50:11,386 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-24 06:50:11,439 INFO /home/frappe/.local/bin/bench worker
+2025-11-24 06:50:11,477 INFO /home/frappe/.local/bin/bench schedule
+2025-11-24 06:52:05,808 INFO /home/frappe/.local/bin/bench start
+2025-11-24 06:52:06,380 INFO /home/frappe/.local/bin/bench worker
+2025-11-24 06:52:06,516 INFO /home/frappe/.local/bin/bench watch
+2025-11-24 06:52:06,630 INFO /home/frappe/.local/bin/bench schedule
+2025-11-24 06:52:06,637 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-24 09:12:46,544 INFO /home/frappe/.local/bin/bench start
+2025-11-24 09:12:47,883 INFO /home/frappe/.local/bin/bench watch
+2025-11-24 09:12:47,916 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-24 09:12:47,919 INFO /home/frappe/.local/bin/bench schedule
+2025-11-24 09:12:47,980 INFO /home/frappe/.local/bin/bench worker
+2025-11-24 09:13:06,018 INFO /home/frappe/.local/bin/bench start
+2025-11-24 09:13:06,565 INFO /home/frappe/.local/bin/bench schedule
+2025-11-24 09:13:06,741 INFO /home/frappe/.local/bin/bench watch
+2025-11-24 09:13:06,829 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-24 09:13:06,847 INFO /home/frappe/.local/bin/bench worker
+2025-11-25 05:31:13,592 INFO /home/frappe/.local/bin/bench start
+2025-11-25 05:31:14,521 INFO /home/frappe/.local/bin/bench worker
+2025-11-25 05:31:14,669 INFO /home/frappe/.local/bin/bench schedule
+2025-11-25 05:31:14,704 INFO /home/frappe/.local/bin/bench watch
+2025-11-25 05:31:14,710 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-25 05:55:41,916 INFO /home/frappe/.local/bin/bench start
+2025-11-25 05:55:42,596 INFO /home/frappe/.local/bin/bench watch
+2025-11-25 05:55:42,734 INFO /home/frappe/.local/bin/bench schedule
+2025-11-25 05:55:42,735 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-25 05:55:42,785 INFO /home/frappe/.local/bin/bench worker
+2025-11-25 09:20:23,347 INFO /home/frappe/.local/bin/bench start
+2025-11-25 09:20:24,400 INFO /home/frappe/.local/bin/bench worker
+2025-11-25 09:20:24,400 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-25 09:20:24,428 INFO /home/frappe/.local/bin/bench schedule
+2025-11-25 09:20:24,439 INFO /home/frappe/.local/bin/bench watch
+2025-11-25 09:22:01,865 INFO /home/frappe/.local/bin/bench start
+2025-11-25 09:22:02,557 INFO /home/frappe/.local/bin/bench worker
+2025-11-25 09:22:02,655 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-25 09:22:02,658 INFO /home/frappe/.local/bin/bench schedule
+2025-11-25 09:22:02,715 INFO /home/frappe/.local/bin/bench watch
+2025-11-25 11:26:27,469 INFO /home/frappe/.local/bin/bench start
+2025-11-25 11:26:28,583 INFO /home/frappe/.local/bin/bench worker
+2025-11-25 11:26:28,656 INFO /home/frappe/.local/bin/bench watch
+2025-11-25 11:26:28,680 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-25 11:26:28,706 INFO /home/frappe/.local/bin/bench schedule
+2025-11-25 11:26:40,477 INFO /home/frappe/.local/bin/bench start
+2025-11-25 11:26:41,158 INFO /home/frappe/.local/bin/bench worker
+2025-11-25 11:26:41,352 INFO /home/frappe/.local/bin/bench serve --port 8080
+2025-11-25 11:26:41,462 INFO /home/frappe/.local/bin/bench schedule
+2025-11-25 11:26:41,552 INFO /home/frappe/.local/bin/bench watch
+2025-11-25 11:27:21,080 INFO /home/frappe/.local/bin/bench start
+2025-11-25 11:27:21,824 INFO /home/frappe/.local/bin/bench watch
+2025-11-25 11:27:21,968 INFO /home/frappe/.local/bin/bench schedule
+2025-11-25 11:27:21,991 INFO /home/frappe/.local/bin/bench worker
+2025-11-25 11:27:22,116 INFO /home/frappe/.local/bin/bench serve --port 8080
